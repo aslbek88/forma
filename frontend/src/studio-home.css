@@ -1,0 +1,16 @@
+.studio-hero{
+ display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);align-items:end;
+ gap:clamp(16px,5vw,82px);padding-block:clamp(35px,6vw,86px) clamp(28px,5vw,75px);
+}
+.studio-hero-label{color:#3c604e;font-size:.9rem;font-weight:700;margin-bottom:clamp(10px,1.7vw,21px)}
+.studio-hero h1{font-size:clamp(43px,5.9vw,90px);line-height:1.02;max-width:16ch;text-wrap:balance;font-weight:730}
+.studio-hero-intro{padding-bottom:3px}
+.studio-hero-intro p{font-size:clamp(1rem,1.55vw,1.29rem);line-height:1.5;max-width:34ch;color:var(--muted)}
+.studio-hero-actions{margin-top:clamp(13px,2vw,24px);display:flex;align-items:center;gap:7px 15px;flex-wrap:wrap}
+.studio-project-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:.9rem;font-weight:720;color:var(--green);text-decoration:underline;text-underline-offset:4px}
+.studio-project-link svg,.studio-hero .button svg{transition:transform .28s var(--ease)}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .studio-project-link:hover svg{transform:translateX(3px)}
+ .studio-hero .button:hover svg{transform:translate(2px,-2px)}
+}
+@media(max-width:750px){.studio-hero{grid-template-columns:minmax(0,1fr)}.studio-hero h1{font-size:clamp(38px,8.6vw,64px)}}

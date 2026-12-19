@@ -1,0 +1,28 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:${HTTP_PORT:-8080}:3000"
+    environment:
+      DATABASE_URL: postgres://forma:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@db:5432/forma
+      APP_ORIGIN: "${APP_ORIGIN:?Set APP_ORIGIN}"
+      PORT: 3000
+      FORMA_ADMIN_KEY_SHA256: "${FORMA_ADMIN_KEY_SHA256:?Set admin hash}"
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: forma
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+      POSTGRES_DB: forma
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U forma -d forma"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  pgdata:

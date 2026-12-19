@@ -1,0 +1,82 @@
+﻿.ferp {
+  --ferp-ink: #182b33; --ferp-secondary: #485f68; --ferp-line: #d1dcda;
+  --ferp-paper: #f9fbfa; --ferp-blue: #244c5f; --ferp-deep: #153e43;
+  container: ferp / inline-size;
+  width: 100%; max-width: 100%; min-width: 0; position: relative; isolation: isolate;
+  overflow: clip; padding: 0; border: 1px solid var(--ferp-line); border-radius: 18px;
+  background: var(--ferp-paper); color: var(--ferp-ink); text-align: left;
+  box-shadow: 0 12px 40px -24px rgba(31,50,53,.36); font-family: inherit; line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+.ferp *, .ferp *::before, .ferp *::after { box-sizing: border-box; }
+.ferp h2, .ferp h3, .ferp p, .ferp dl, .ferp dd { margin: 0; }
+.ferp .ferp-mast, .ferp .ferp-intro, .ferp .ferp-sizing, .ferp .ferp-materials, .ferp .ferp-decision, .ferp .ferp-foot { padding-inline: clamp(16px,4cqi,39px); }
+.ferp .ferp-mast { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--ferp-deep); color: #f6fbf9; padding-block: 13px; font-size: 13px; }
+.ferp .ferp-product { font-weight: 680; letter-spacing: -.02em; }
+.ferp .ferp-product span { color: #99b9b9; padding-inline: 5px; }
+.ferp .ferp-lab { border: 1px solid #83a6a6; color: #e8f3ee; border-radius: 99px; padding: 2px 9px; font-size: 11px; white-space: nowrap; }
+.ferp .ferp-intro { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: clamp(19px,4cqi,34px); }
+.ferp .ferp-kicker, .ferp .ferp-recipe>span { color: var(--ferp-secondary); font-size: 12px; font-weight: 630; }
+.ferp .ferp-title { color: var(--ferp-ink); font-size: clamp(29px,5cqi,44px); font-weight: 640; letter-spacing: -.045em; line-height: 1.14; margin-top: 5px; }
+.ferp .ferp-desc { margin-top: 8px; color: var(--ferp-secondary); font-size: 14px; max-width: 50ch; }
+.ferp .ferp-recipe { min-width: 19ch; border-left: 2px solid #adbbb6; padding-left: 17px; display: grid; align-content: start; gap: 2px; }
+.ferp .ferp-recipe strong { font-size: 16px; font-weight: 650; }
+.ferp .ferp-recipe small, .ferp .ferp-hint { color: var(--ferp-secondary); font-size: 12px; }
+.ferp .ferp-sizing { display: flex; gap: clamp(14px,4cqi,48px); align-items: center; background: #eaf0ee; border-block: 1px solid var(--ferp-line); padding-block: 17px; }
+.ferp .ferp-control { flex: 0 1 170px; }
+.ferp .ferp-control label, .ferp .ferp-metrics dt { font-size: 12px; font-weight: 650; color: var(--ferp-secondary); display: block; }
+.ferp .ferp-inputwrap { display: flex; align-items: center; border: 1px solid #859b9c; border-radius: 7px; padding-right: 9px; background: #fff; margin: 4px 0; }
+.ferp .ferp-inputwrap:focus-within { border-color: var(--ferp-blue); outline: 2px solid var(--ferp-blue); outline-offset: 2px; }
+.ferp .ferp-inputwrap input { width: 100%; flex: 1; min-width: 0; padding: 8px; min-height: 43px; background: transparent; color: var(--ferp-ink); font-family: inherit; font-size: 18px; font-weight: 650; line-height: 1.2; border: none; box-shadow: none; border-radius: 0; }
+.ferp .ferp-inputwrap input:focus-visible { outline: none; }
+.ferp .ferp-inputwrap span { color: var(--ferp-secondary); font-size: 12px; }
+.ferp .ferp-metrics { display: grid; grid-template-columns: auto auto; align-items: center; flex: 1; gap: 16px; }
+.ferp .ferp-metrics dd { color: var(--ferp-ink); font-size: clamp(22px,4.3cqi,37px); font-weight: 580; letter-spacing: -.05em; line-height: 1.18; margin-top: 4px; white-space: nowrap; }
+.ferp .ferp-metrics dd small { font-size: .53em; letter-spacing: -.02em; color: var(--ferp-secondary); font-weight: 560; }
+.ferp .ferp-materials { padding-block: 18px 8px; }
+.ferp .ferp-sectionhead, .ferp .ferp-unit, .ferp .ferp-foot, .ferp .ferp-decision { display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+.ferp .ferp-sectionhead h3 { font-size: 17px; letter-spacing: -.025em; }
+.ferp .ferp-sectionhead span, .ferp .ferp-foot { font-size: 12px; color: var(--ferp-secondary); }
+.ferp table { width: 100%; border-collapse: collapse; margin: 12px 0 0; table-layout: auto; }
+.ferp table th, .ferp table td { color: var(--ferp-ink); border: 0; border-bottom: 1px solid var(--ferp-line); padding: 9px 3px; text-align: right; font-size: 13px; line-height: 1.35; white-space: nowrap; }
+.ferp table thead th { font-size: 12px; font-weight: 600; color: var(--ferp-secondary); }
+.ferp table th:first-child { padding-left: 0; text-align: left; white-space: normal; }
+.ferp table th:last-child, .ferp table td:last-child { padding-right: 0; }
+.ferp table tbody th { font-weight: 600; }
+.ferp table th small { display: block; color: var(--ferp-secondary); font-size: 11px; font-weight: 450; }
+.ferp table .ferp-deficit { color: #92391d; font-weight: 700; }
+.ferp .ferp-unit { padding-block: 11px; color: var(--ferp-secondary); font-size: 13px; }
+.ferp .ferp-unit strong { color: var(--ferp-ink); }
+.ferp .ferp-decision { padding-block: 15px; background: #e6f1eb; border-block: 1px solid #c8dbd0; }
+.ferp .ferp-decision.ferp-short, .ferp .ferp-decision.ferp-invalid { background: #f9eddf; border-color: #e7d4bd; }
+.ferp .ferp-decision strong { display: block; font-size: 16px; }
+.ferp .ferp-decision p { color: #3f5650; font-size: 13px; margin-top: 3px; }
+.ferp .ferp-btn { color: #fff; white-space: nowrap; background: var(--ferp-deep); border: 1px solid transparent; padding: 10px 15px; min-height: 44px; border-radius: 8px; font-size: 13px; font-weight: 650; transition: background .2s ease, box-shadow .2s ease; }
+.ferp .ferp-btn:hover:not(:disabled) { background: #245a5d; box-shadow: 0 3px 8px #213e3f22; }
+.ferp button:focus-visible { outline: 2px solid #1e5167; outline-offset: 3px; }
+.ferp .ferp-btn:disabled { opacity: .55; cursor: not-allowed; }
+.ferp .ferp-foot { padding-block: 6px; min-height: 48px; }
+.ferp .ferp-foot button { font-size: 12px; font-weight: 650; background: none; border: 0; color: var(--ferp-blue); text-align: left; text-decoration: underline; text-underline-offset: .24em; min-height: 44px; padding: 2px; }
+@container ferp (max-width: 580px) {
+  .ferp .ferp-intro { display: block; }
+  .ferp .ferp-recipe { margin-top: 14px; border-left: none; padding: 0; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+  .ferp .ferp-recipe>span { display: none; } .ferp .ferp-recipe strong { font-size: 13px; }
+  .ferp .ferp-sizing { align-items: start; flex-wrap: wrap; gap: 12px; }
+  .ferp .ferp-control { flex-basis: 100%; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .ferp .ferp-inputwrap { flex: 0 1 110px; margin: 0; } .ferp .ferp-hint { margin-left: auto; }
+  .ferp .ferp-sectionhead span { display: none; }
+}
+@container ferp (max-width: 430px) {
+  .ferp .ferp-mast, .ferp .ferp-intro, .ferp .ferp-sizing, .ferp .ferp-materials, .ferp .ferp-decision, .ferp .ferp-foot { padding-inline: 13px; }
+  .ferp .ferp-decision,.ferp .ferp-foot { gap: 6px; align-items: flex-start; flex-direction: column; }
+  .ferp .ferp-foot { padding-block: 10px; }
+  .ferp .ferp-decision .ferp-btn { margin-top: 5px; }
+  .ferp .ferp-hint { margin: 0; }
+  .ferp table th,.ferp table td { white-space: normal; overflow-wrap: anywhere; font-size: 12px; }
+  .ferp table thead th { font-size: 11px; }
+  .ferp table th:first-child { width: 33%; }
+}
+@container ferp (max-width: 265px) {
+  .ferp .ferp-metrics { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .ferp .ferp-btn { transition: none; } }

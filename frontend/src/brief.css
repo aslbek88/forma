@@ -1,0 +1,33 @@
+.studio-brief{padding-bottom:clamp(48px,7vw,102px);scroll-margin-top:88px}
+.studio-brief:focus{outline:none}
+.studio-brief-panel{
+ display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:start;
+ gap:clamp(23px,5vw,74px);padding:clamp(19px,4.4vw,64px);
+ border-radius:clamp(18px,3vw,36px);border:1px solid #354c3e25;
+ background:radial-gradient(ellipse at 0 0,#ebf4e8,transparent 66%),#fbfaf5;box-shadow:0 17px 42px -29px #1b3f2b82;
+}
+.studio-brief-intro h2{font-size:clamp(38px,5.4vw,76px);text-wrap:balance}
+.studio-brief-intro p{font-size:clamp(.95rem,1.25vw,1.14rem);max-width:36ch;margin:13px 0 0;color:var(--muted)}
+.studio-brief-intro .studio-brief-privacy{font-size:.84rem}
+.studio-brief-privacy a{display:inline-flex;min-height:44px;align-items:center;gap:4px;color:var(--green);font-weight:720;text-decoration:underline;text-underline-offset:4px}
+.studio-brief-form,.studio-brief-result{min-width:0;display:grid;gap:8px}
+.studio-brief-form label,.studio-brief-result label{color:var(--ink);font-size:.91rem;font-weight:740}
+.studio-brief-form label small{color:var(--muted);font-size:.75rem;font-weight:540}
+.studio-brief-select{position:relative;margin-bottom:5px}
+.studio-brief-select svg{position:absolute;pointer-events:none;right:13px;top:50%;transform:translateY(-50%) rotate(135deg);color:var(--green);width:16px;height:16px}
+.studio-brief select,.studio-brief textarea{
+ width:100%;min-width:0;background:#fffdf7;border:1px solid #5b746665;color:var(--ink);padding:10px 12px;
+ border-radius:11px;min-height:46px;font:inherit;font-size:16px;
+}
+.studio-brief select{appearance:none;padding-right:36px}
+.studio-brief textarea{resize:vertical;margin-bottom:5px;line-height:1.44}
+.studio-brief textarea::placeholder{color:#58635a}
+.studio-brief [aria-invalid=true]{border-color:#a43643}
+.studio-brief .studio-brief-error{color:#8c2837;font-size:.88rem;font-weight:660}
+.studio-brief-form>.button{justify-self:start;margin-top:4px}
+.studio-brief-result h3{font-size:clamp(24px,3vw,39px);line-height:1.07;letter-spacing:-.052em;margin-bottom:5px;scroll-margin-top:90px}
+.studio-brief-result textarea{min-height:140px;white-space:pre-wrap;overflow-wrap:anywhere}
+.studio-brief-actions{display:flex;gap:7px;flex-wrap:wrap}
+.studio-brief-edit{min-height:44px;border:0;border-radius:999px;background:transparent;color:var(--green);font-size:.87rem;font-weight:720;text-decoration:underline;text-underline-offset:4px;padding:0 10px}
+.studio-brief-feedback{color:var(--muted);font-size:.84rem;min-height:1.55em}
+@media(max-width:720px){.studio-brief-panel{grid-template-columns:minmax(0,1fr)}}

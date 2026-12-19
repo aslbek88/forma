@@ -1,0 +1,50 @@
+
+.admin-shell,.admin-login{padding:clamp(18px,5vw,68px);margin:auto;max-width:1340px;color:#25372c}
+.admin-login{max-width:680px}
+.admin-kicker,.admin-login>p:not(.admin-notice){color:#486253;font-weight:550}
+.admin-login h1,.admin-shell h1{font-size:clamp(39px,6vw,76px);letter-spacing:-.055em;margin:7px 0 12px}
+.admin-login form,.admin-search{display:grid;gap:8px;margin:23px 0}
+.admin-login label,.admin-search label{font-weight:730}
+.admin-login a,.admin-nav a{text-decoration:underline;text-underline-offset:3px}
+.admin-top,.admin-nav,.admin-stats,.admin-search div,.admin-detail-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.admin-top,.admin-detail-top{justify-content:space-between}
+.admin-top h1{margin-bottom:1px}
+.admin-announcement{min-height:24px;color:#285242}
+.admin-shell button,.admin-login button,.admin-shell input:not([type=radio]),.admin-login input{min-height:44px;font:inherit;border:1px solid #a2b8a9;border-radius:12px;background:#f9fbf7;color:#25372c;padding:8px 13px}
+.admin-shell button:hover:not(:disabled),.admin-login button:hover:not(:disabled){border-color:#315b49;background:#eff7ee}
+.admin-shell button:disabled,.admin-login button:disabled{opacity:.52;cursor:not-allowed}
+.admin-shell .admin-primary,.admin-login .admin-primary,.admin-stats button[aria-pressed=true]{color:white;background:#275443;border-color:#275443;font-weight:700}
+.admin-shell .admin-primary:hover:not(:disabled),.admin-login .admin-primary:hover:not(:disabled),.admin-stats button[aria-pressed=true]:hover{color:white;background:#1c4334}
+.admin-login .admin-primary{justify-self:start;min-width:112px}
+.admin-notice{color:#8a2538}
+.admin-stats button strong{padding-inline:4px;font-variant-numeric:tabular-nums}
+.admin-search input{width:min(54vw,340px)}
+.admin-columns{display:grid;grid-template-columns:minmax(260px,.85fr) minmax(0,1.15fr);gap:clamp(12px,3vw,32px);align-items:start}
+.admin-queue,.admin-detail{overflow-wrap:anywhere;min-width:0;border-radius:20px;background:#eff5ed;padding:clamp(12px,2vw,23px)}
+.admin-queue h2,.admin-detail h2{font-size:26px;letter-spacing:-.05em;margin-bottom:5px}
+.admin-queue p,.admin-detail p{color:#415649}
+.admin-detail h3{font-size:22px;margin:12px 0 2px;text-wrap:balance}
+.admin-queue ol,.admin-history ol{padding:0;list-style:none}
+.admin-queue ol li+li{margin-top:6px}
+.admin-queue button.admin-row{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:5px;width:100%;text-align:left}
+.admin-row strong,.admin-row span{grid-column:1/-1}
+.admin-row time{font-size:12px;align-self:center}
+.admin-row[aria-pressed=true]{outline:2px solid #315d4c;outline-offset:-2px}
+.admin-pill{border-radius:12px;padding:2px 7px;background:#d7eae0;color:#123e2b;font-size:12px;font-weight:740;justify-self:start}
+.admin-pill.review{background:#f0e4bf;color:#644609}
+.admin-pill.resolved{background:#e3e8e4;color:#35473c}
+.admin-detail .admin-message{white-space:pre-wrap;color:#26382e;background:#f9fcf7;border-radius:12px;padding:12px;margin:13px 0}
+.admin-status fieldset{padding:0;margin:0 0 8px;border:0;display:flex;flex-wrap:wrap;gap:4px}
+.admin-status legend{font-weight:730;margin-bottom:5px}
+.admin-status fieldset label{display:flex;min-height:44px;align-items:center;gap:5px;padding:4px 9px;border-radius:12px;background:#f9fbf7;cursor:pointer}
+.admin-status input{accent-color:#285443;margin:0}
+.admin-history{margin-top:15px}
+.admin-history summary{min-height:44px;cursor:pointer}
+.admin-history li{font-size:14px;margin-block:5px}
+@media(max-width:740px){.admin-columns{grid-template-columns:1fr}.admin-detail[data-open=true]{grid-row:1}.admin-columns .admin-queue{grid-row:auto}.admin-top{align-items:start}.admin-nav{justify-content:flex-start}}
+
+.admin-save-message{min-height:24px;margin:6px 0;color:#285242;font-weight:640}
+
+.admin-pill{font-size:14px}
+@media(max-width:470px){.admin-search div{display:grid;grid-template-columns:minmax(0,1fr) auto;max-width:410px}.admin-search input{width:100%}.admin-search button[type=reset]{justify-self:start;grid-column:1/-1}}
+body{margin:0;font:16px/1.45 system-ui,sans-serif}*{box-sizing:border-box}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit}:focus-visible{outline:3px solid #304aff;outline-offset:3px}
